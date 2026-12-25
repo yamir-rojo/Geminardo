@@ -1,6 +1,12 @@
-# Geminardo
+<p align="center">
+  <img src="res/geminardo.ico" alt="Geminardo" width="64" height="64" />
+</p>
 
-Ultra-lightweight **100% Rust** Windows widget that monitors your real-time **Gemini** quota (`Weekly` & `5-hour` limits) directly from `agy.exe usage --json` — with **0 tokens** consumed.
+<h1 align="center">Geminardo</h1>
+
+<p align="center">
+  Ultra-lightweight <strong>100% Rust</strong> Windows widget that monitors your real-time <strong>Gemini</strong> quota (<code>Weekly</code> &amp; <code>5-hour</code> limits) directly from <code>agy.exe usage --json</code> — with <strong>0 tokens</strong> consumed.
+</p>
 
 ## Features
 
